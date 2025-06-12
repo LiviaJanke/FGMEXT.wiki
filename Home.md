@@ -1,0 +1,9 @@
+Record of the FGM EXTM data-processing, validation and submission
+
+1. Create a page for each date processed
+1. Record the success/failure plus any validation steps
+1. Note any unusual features
+1. Record if the CEF file is to be submitted to the CSA (*copy* the file to the submission folder)
+1. Tag the repo with date-code of the processed data to allow retrieval of the code used
+  
+[[20010322]]
