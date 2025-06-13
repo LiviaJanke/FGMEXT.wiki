@@ -1,3 +1,4 @@
+# EXTM
 Record of the FGM EXTM data-processing, validation and submission
 
 1. Create a page for each date attempted
@@ -8,7 +9,11 @@ Record of the FGM EXTM data-processing, validation and submission
 1. Tag the repo with date-code of the processed data to allow retrieval of the code used
 1. Transfer files to CAA per [[SubmissionProcedure]]
 
-[[20010320]]  
-[[20010322]]  
+
+## Submitted
 [[20010324]]  
 [[20010329]]
+## Working
+## Rejected
+[[20010320]]  
+[[20010322]]  
