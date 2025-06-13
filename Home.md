@@ -6,6 +6,7 @@ Record of the FGM EXTM data-processing, validation and submission
 1. Record if the CEF file is to be submitted to the CSA 
 1. **copy** the file to the submission folder
 1. Tag the repo with date-code of the processed data to allow retrieval of the code used
+1. Transfer files to CAA per [[SubmissionProcedure]]
 
 [[20010320]]  
 [[20010322]]  
