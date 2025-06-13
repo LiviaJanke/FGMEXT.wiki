@@ -17,3 +17,7 @@ Record of the FGM EXTM data-processing, validation and submission
 ## Rejected
 [[20010320]]  
 [[20010322]]  
+
+| **Date** | **Comment** |  
+| --- | --- |  
+| 20010331 | 2 EXTM periods - first - only limited data C1234 | 
