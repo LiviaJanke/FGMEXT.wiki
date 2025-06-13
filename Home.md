@@ -17,6 +17,7 @@ Record of the FGM EXTM data-processing, validation and submission
 [[20010403]]
 [[20010420]]
 [[20010503]]
+[[20010511]]
 ## Inspected
 
 | **Date** | **Comment** |  
@@ -27,3 +28,10 @@ Record of the FGM EXTM data-processing, validation and submission
 |20010404|5h around perigee - not pursued| 
 |[[20010405]]|processing issues|
 |20010407|short, throws errors|
+|20010424|processing issues|
+|20010427|unmatched entry/exit|
+|20010429|unmatched entry/exit|
+|20010505|C134 no valid packets C2 minimal|
+|20010509|C123 issues but C4 8/23h could be processed|
+
+
