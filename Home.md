@@ -15,6 +15,7 @@ Record of the FGM EXTM data-processing, validation and submission
 [[20010329]]
 ## Working
 [[20010403]]
+[[20010420]]
 ## Inspected
 
 | **Date** | **Comment** |  
@@ -24,3 +25,4 @@ Record of the FGM EXTM data-processing, validation and submission
 | 20010331 | 2 EXTM periods - first - only limited data C1234 |
 |20010404|5h around perigee - not pursued| 
 |[[20010405]]|processing issues|
+|20010407|short, throws errors|
