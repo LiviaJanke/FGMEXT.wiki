@@ -15,10 +15,11 @@ Record of the FGM EXTM data-processing, validation and submission
 [[20010329]]
 ## Working
 [[20010403]]
-## Rejected
+## Inspected
 
 | **Date** | **Comment** |  
 | --- | --- |  
 | [[20010320]] | C1 no matched exit C234 not tried |
 | [[20010322]] | Rejected  |
-| 20010331 | 2 EXTM periods - first - only limited data C1234 | 
+| 20010331 | 2 EXTM periods - first - only limited data C1234 |
+|20010404|5h around perigee - not pursued| 
