@@ -23,3 +23,4 @@ Record of the FGM EXTM data-processing, validation and submission
 | [[20010322]] | Rejected  |
 | 20010331 | 2 EXTM periods - first - only limited data C1234 |
 |20010404|5h around perigee - not pursued| 
+|[[20010405]]|processing issues|
