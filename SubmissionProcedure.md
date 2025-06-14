@@ -4,6 +4,7 @@ Files to be submitted are `.cef` files in the `./submission` folder.
 Example below for the case of a **submission date** 20250613 with **version number** 01 for that day 
 ```
 cd ./submission
+find . -name "*.cef" -exec /Users/cmcarr/_cefmdd_v1/cefmdd_v1 -i /Users/cmcarr/_cefmdd_v1/headers -i /Users/cmcarr/_cefmdd_v1/headers/fgm  -f {} \;
 gzip *
 md5 *
 touch CAA_FGM_EXTM_20250613_01.lis then edit locally to add
